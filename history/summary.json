@@ -4,16 +4,16 @@
     "url": "https://www.familie-dokter.net",
     "icon": "https://icons.duckduckgo.com/ip3/www.familie-dokter.net.ico",
     "slug": "familie-dokter-net",
-    "status": "up",
+    "status": "down",
     "uptime": "99.63%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
     "time": 364,
-    "timeDay": 5235,
-    "timeWeek": 1935,
-    "timeMonth": 782,
+    "timeDay": 0,
+    "timeWeek": 2163,
+    "timeMonth": 787,
     "timeYear": 364,
     "dailyMinutesDown": {
       "2026-03-06": 273,
@@ -32,7 +32,8 @@
       "2026-05-22": 52,
       "2026-09-20": 26,
       "2026-10-21": 508,
-      "2026-10-27": 28
+      "2026-10-27": 28,
+      "2026-12-13": 1
     }
   },
   {
@@ -47,9 +48,9 @@
     "uptimeMonth": "87.71%",
     "uptimeYear": "98.09%",
     "time": 264,
-    "timeDay": 313,
-    "timeWeek": 483,
-    "timeMonth": 602,
+    "timeDay": 311,
+    "timeWeek": 482,
+    "timeMonth": 601,
     "timeYear": 264,
     "dailyMinutesDown": {
       "2026-09-12": 23,
@@ -116,16 +117,16 @@
     "url": "https://nextcloud.familie-dokter.net",
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.familie-dokter.net.ico",
     "slug": "next-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "97.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.76%",
+    "uptimeMonth": "99.75%",
     "uptimeYear": "97.99%",
     "time": 337,
-    "timeDay": 279,
-    "timeWeek": 253,
-    "timeMonth": 161,
+    "timeDay": 0,
+    "timeWeek": 273,
+    "timeMonth": 162,
     "timeYear": 337,
     "dailyMinutesDown": {
       "2026-03-08": 34,
@@ -165,7 +166,8 @@
       "2026-10-27": 26,
       "2026-11-02": 82,
       "2026-11-28": 47,
-      "2026-12-04": 60
+      "2026-12-04": 60,
+      "2026-12-13": 0
     }
   }
 ]
