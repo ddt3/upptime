@@ -7,8 +7,8 @@
     "status": "down",
     "uptime": "99.52%",
     "uptimeDay": "69.59%",
-    "uptimeWeek": "95.54%",
-    "uptimeMonth": "98.97%",
+    "uptimeWeek": "95.43%",
+    "uptimeMonth": "98.95%",
     "uptimeYear": "99.52%",
     "time": 365,
     "timeDay": 595,
@@ -33,7 +33,7 @@
       "2026-09-20": 26,
       "2026-10-21": 508,
       "2026-10-27": 28,
-      "2026-12-14": 398,
+      "2026-12-14": 408,
       "2026-12-13": 53
     }
   },
@@ -42,20 +42,19 @@
     "url": "https://www.redgrendel.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.redgrendel.com.ico",
     "slug": "red-grendel",
-    "status": "up",
-    "uptime": "98.09%",
-    "uptimeDay": "98.28%",
-    "uptimeWeek": "96.74%",
+    "status": "down",
+    "uptime": "98.10%",
+    "uptimeDay": "98.20%",
+    "uptimeWeek": "96.73%",
     "uptimeMonth": "89.19%",
-    "uptimeYear": "98.09%",
+    "uptimeYear": "98.10%",
     "time": 271,
-    "timeDay": 3370,
-    "timeWeek": 638,
-    "timeMonth": 675,
+    "timeDay": 2538,
+    "timeWeek": 625,
+    "timeMonth": 669,
     "timeYear": 271,
     "dailyMinutesDown": {
-      "2026-09-13": 60,
-      "2026-09-12": 5,
+      "2026-09-13": 19,
       "2026-09-14": 44,
       "2026-09-15": 63,
       "2026-09-16": 37,
@@ -111,7 +110,7 @@
       "2026-12-11": 22,
       "2026-12-12": 30,
       "2026-12-13": 125,
-      "2026-12-14": 25
+      "2026-12-14": 26
     }
   },
   {
@@ -120,11 +119,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.familie-dokter.net.ico",
     "slug": "next-cloud",
     "status": "down",
-    "uptime": "97.87%",
+    "uptime": "97.86%",
     "uptimeDay": "63.74%",
-    "uptimeWeek": "94.71%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "97.87%",
+    "uptimeWeek": "94.60%",
+    "uptimeMonth": "98.51%",
+    "uptimeYear": "97.86%",
     "time": 335,
     "timeDay": 145,
     "timeWeek": 238,
@@ -169,7 +168,7 @@
       "2026-11-02": 82,
       "2026-11-28": 47,
       "2026-12-04": 60,
-      "2026-12-14": 481,
+      "2026-12-14": 492,
       "2026-12-13": 52
     }
   }
