@@ -47,12 +47,12 @@
     "uptime": "98.05%",
     "uptimeDay": "98.86%",
     "uptimeWeek": "94.35%",
-    "uptimeMonth": "89.03%",
+    "uptimeMonth": "89.04%",
     "uptimeYear": "98.05%",
     "time": 273,
     "timeDay": 293,
-    "timeWeek": 631,
-    "timeMonth": 589,
+    "timeWeek": 663,
+    "timeMonth": 594,
     "timeYear": 273,
     "dailyMinutesDown": {
       "2026-09-15": 63,
@@ -121,17 +121,17 @@
     "url": "https://nextcloud.familie-dokter.net",
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.familie-dokter.net.ico",
     "slug": "next-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "97.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.58%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "90.57%",
     "uptimeMonth": "97.59%",
     "uptimeYear": "97.81%",
-    "time": 332,
-    "timeDay": 198,
-    "timeWeek": 159,
-    "timeMonth": 165,
-    "timeYear": 332,
+    "time": 331,
+    "timeDay": 125,
+    "timeWeek": 148,
+    "timeMonth": 162,
+    "timeYear": 331,
     "dailyMinutesDown": {
       "2026-03-08": 34,
       "2026-03-09": 59,
@@ -173,7 +173,8 @@
       "2026-12-04": 60,
       "2026-12-14": 522,
       "2026-12-13": 52,
-      "2026-12-15": 376
+      "2026-12-15": 376,
+      "2026-12-20": 0
     }
   }
 ]
