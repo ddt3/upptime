@@ -43,16 +43,16 @@
     "url": "https://www.redgrendel.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.redgrendel.com.ico",
     "slug": "red-grendel",
-    "status": "down",
+    "status": "up",
     "uptime": "97.40%",
-    "uptimeDay": "96.50%",
-    "uptimeWeek": "69.80%",
-    "uptimeMonth": "82.69%",
+    "uptimeDay": "96.51%",
+    "uptimeWeek": "69.72%",
+    "uptimeMonth": "82.68%",
     "uptimeYear": "97.40%",
     "time": 273,
-    "timeDay": 482,
-    "timeWeek": 295,
-    "timeMonth": 482,
+    "timeDay": 440,
+    "timeWeek": 290,
+    "timeMonth": 480,
     "timeYear": 273,
     "dailyMinutesDown": {
       "2026-09-16": 19,
@@ -118,7 +118,7 @@
       "2026-12-25": 157,
       "2026-12-24": 119,
       "2026-12-26": 457,
-      "2026-12-27": 0
+      "2026-12-27": 8
     }
   },
   {
